@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Profil - Tanpa CSS</title>
+</head>
+<body>
+
+    <!-- Section 1: Navbar di Tengah & Diperbesar -->
+    <section>
+        <center>
+            <h1>NAVIGASI UTAMA</h1>
+            <strong>
+                <a href="#section2">Tentang</a> |
+                <a href="#section3">Biodata</a> |
+                <a href="#section4">Portofolio</a>
+            </strong>
+        </center>
+    </section>
+
+    <hr>
+
+    <!-- Section 2: Judul di Kiri, Foto di Kanan Menggunakan Tabel -->
+    <section id="section2">
+        <h2>Tentang Saya</h2>
+        <table border="1" cellpadding="15" cellspacing="0" width="100%">
+            <tr>
+                <td width="60%" valign="top">
+                    <h3>Web Developer Pemula</h3>
+                    <p>Saya seorang pengembang web pemula yang tertarik pada teknologi dan inovasi. Saya sedang belajar HTML, CSS, dan JavaScript untuk membangun aplikasi web yang bermanfaat.</p>
+                </td>
+                <td width="40%" align="center" valign="middle"> <!-- valign="middle" untuk sejajarkan vertikal -->
+                    <!-- Gambar dikecilkan dan proporsional -->
+                    <img src="C:\Users\selen\OneDrive\Pictures\foto isal\WhatsApp Image 2024-12-11 at 18.33.26_961ad4c1.jpg" 
+                         alt="SALL SKIBIDI" 
+                         width="200" height="200" 
+                         style="object-fit: cover; width: 200px; height: 200px; border-radius: 10px;"> <!-- Tambahkan border-radius jika ingin sudut membulat -->
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Section 3: Biodata (6 Kotak dalam Tabel) -->
+    <section id="section3">
+        <h2>Biodata</h2>
+        <table border="1" cellpadding="10" cellspacing="5">
+            <tr>
+                <td><strong>Nama Lengkap:</strong> Muhammad Faisal Aprila</td>
+                <td><strong>Tempat Lahir:</strong> Bekasi</td>
+            </tr>
+            <tr>
+                <td><strong>Tanggal Lahir:</strong> 14 April 2008</td>
+                <td><strong>Sekolah:</strong> Smk boedi luhur</td>
+            </tr>
+            <tr>
+                <td><strong>Email:</strong> Selenagombret@email.com</td>
+                <td><strong>No. HP:</strong> 0851-3333-6538</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Section 4: Portofolio -->
+    <section id="section4">
+        <h2>Portofolio</h2>
+        <ul>
+            <li>
+                <strong>Proyek 1: Website Portofolio</strong><br>
+                <!-- Gambar dibuat pas dan proporsional -->
+                <img src="C:\Users\selen\OneDrive\Pictures\Screenshots\Screenshot 2025-10-15 181541.png" 
+                     alt="Website Portofolio" 
+                     width="200" height="150" 
+                     style="object-fit: cover; width: 200px; height: 150px;">
+                <br>
+                Deskripsi: Website portofolio sederhana menggunakan HTML dan JavaScript.
+            </li>
+        </ul>
+    </section>
+
+</body>
+</html>
